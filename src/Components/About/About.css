@@ -1,0 +1,197 @@
+.about-section-container {
+  margin-top: 8rem;
+  padding: 0 1.5rem;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-background-image-container {
+  position: absolute;
+  left: -162px;
+  z-index: -2;
+  display: block;
+}
+
+.about-section-image-container {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-section-image-container img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.about-section-text-container {
+  flex: 1;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.primary-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #2b2b2b;
+}
+
+.primary-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.primary-link {
+  color: #ff7a00;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primary-subheading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e37c2d;
+  margin-bottom: 0.5rem;
+}
+
+.why-chayankaro-section {
+  overflow: hidden;
+  transition: max-height 1.2s ease;
+}
+
+.why-chayankaro-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.about-buttons-container {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.about-secondary-button {
+  background-color: #ff9a33;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.about-secondary-button:hover {
+  background-color: #e37c2d;
+}
+
+.watch-video-button {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  border-radius: 5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #484848;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.watch-video-button svg {
+  font-size: 3rem;
+  margin-right: 1rem;
+}
+
+/* ----------------------------------- */
+/* 💻 Tablet (768px–1023px) */
+/* ----------------------------------- */
+@media screen and (max-width: 1023px) {
+  .about-section-container {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 6rem;
+  }
+
+  .about-section-image-container,
+  .about-section-text-container {
+    max-width: 100%;
+  }
+
+  .about-background-image-container {
+    display: none;
+  }
+
+  .primary-heading {
+    font-size: 2.2rem;
+  }
+
+  .primary-text {
+    font-size: 1rem;
+  }
+
+  .primary-subheading {
+    font-size: 1.3rem;
+  }
+
+  .about-buttons-container {
+    justify-content: center;
+  }
+
+  .why-chayankaro-list {
+    text-align: left;
+    padding-left: 2rem;
+  }
+}
+
+/* ----------------------------------- */
+/* 📱 Mobile (<768px) */
+/* ----------------------------------- */
+@media screen and (max-width: 767px) {
+  .about-section-container {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 4rem;
+    padding: 0 1rem;
+  }
+
+  .about-section-text-container {
+    padding: 0;
+    align-items: center;
+  }
+
+  .primary-heading {
+    font-size: 2rem;
+    line-height: 1.3;
+  }
+
+  .primary-text {
+    font-size: 0.95rem;
+  }
+
+  .primary-subheading {
+    font-size: 1.2rem;
+  }
+
+  .why-chayankaro-list {
+    padding-left: 1.5rem;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}

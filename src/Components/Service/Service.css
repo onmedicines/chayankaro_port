@@ -1,0 +1,151 @@
+/* ServiceAccordion.css */
+.service-wrapper {
+  padding: 0px 30px;
+  text-align: center;
+  margin-top: 7rem;
+}
+
+.service-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 3rem;
+}
+
+.primary-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1e1e1e;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  position: relative;
+}
+
+.primary-heading::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto 0.5rem;
+  border-radius: 2px;
+}
+
+.primary-text {
+  font-size: 1.125rem;
+  color: #555;
+  max-width: 800px;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.service-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 0;
+}
+
+.service-image-box {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.service-img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-accordion-box {
+  flex: 2 1 300px;
+  max-width: 700px;
+}
+
+.accordion-custom {
+  margin-bottom: 16px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(255, 165, 0, 0.2);
+  transition: box-shadow 0.3s ease-in-out;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.accordion-title {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #ff7a00;
+  border-bottom: 2px solid #ffb366;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  text-align: left;
+}
+
+.accordion-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .primary-heading {
+    font-size: 2.2rem;
+  }
+
+  .primary-text {
+    font-size: 1rem;
+  }
+
+  .service-img {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-image-box,
+  .service-accordion-box {
+    max-width: 100%;
+  }
+
+  .primary-heading {
+    text-align: center;
+  }
+
+  .primary-text {
+    text-align: center;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-wrapper {
+    padding: 0 15px;
+  }
+
+  .primary-heading {
+    font-size: 1.8rem;
+  }
+
+  .primary-text {
+    font-size: 0.95rem;
+  }
+
+  .accordion-title {
+    font-size: 1rem;
+  }
+
+  .accordion-list li {
+    font-size: 0.9rem;
+  }
+}

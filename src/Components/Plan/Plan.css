@@ -1,0 +1,43 @@
+.plan-section-wrapper {
+  margin-top: 7rem;
+}
+
+.plan-section-top p {
+  text-align: center;
+  max-width: 800px !important;
+}
+
+.plan-section-top h1 {
+  max-width: 700px !important;
+}
+
+.plan-section-top h1 {
+  max-width: 900px !important;
+}
+
+.plan-section-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Responsive: if screen is too small, reduce size */
+@media (max-width: 768px) {
+  .pricing-container {
+    gap: 10px;
+  }
+
+  .pricing-card {
+    padding: 15px;
+    min-width: 180px;
+  }
+
+  .pricing-title {
+    font-size: 18px;
+  }
+
+  .pricing-features li {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,152 @@
+.work-section-wrapper {
+  margin-top: 7rem;
+  padding: 0 1rem;
+}
+
+.work-section-top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.work-section-top p {
+  text-align: center;
+  max-width: 800px;
+}
+
+.work-section-top h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.work-section-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.work-card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem 2rem 1.5rem 4rem;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(255, 165, 0, 0.15);
+  width: 100%;
+  max-width: 700px;
+  flex: 1 1 300px;
+}
+
+.work-icon-wrapper {
+  position: absolute;
+  left: -30px;
+  background-color: #fff2e6;
+  border: 2px solid #ff9a33;
+  border-radius: 50%;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(255, 165, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.work-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.work-card-content {
+  margin-left: 2rem;
+}
+
+.work-card-content h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ff7a00;
+}
+
+.work-card-content p {
+  margin: 0.5rem 0 0;
+  color: #333;
+}
+
+/* ----------------------- */
+/* 💻 Tablet (768px–1023px) */
+/* ----------------------- */
+@media screen and (max-width: 1023px) {
+  .work-section-wrapper {
+    margin-top: 5rem;
+  }
+
+  .work-section-top h2 {
+    font-size: 2.2rem;
+  }
+
+  .work-card {
+    flex-direction: row;
+    padding-left: 3rem;
+  }
+
+  .work-icon-wrapper {
+    left: -25px;
+    padding: 0.8rem;
+  }
+
+  .work-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .work-card-content h3 {
+    font-size: 1.1rem;
+  }
+}
+
+/* ---------------------- */
+/* 📱 Mobile (<768px)     */
+/* ---------------------- */
+@media screen and (max-width: 767px) {
+  .work-section-top h2 {
+    font-size: 2rem;
+  }
+
+  .primary-heading {
+    font-size: 2rem !important;
+    text-align: center;
+  }
+
+  .primary-text {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .work-card {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem 1.5rem 1rem;
+    text-align: center;
+  }
+
+  .work-icon-wrapper {
+    position: static;
+    margin-bottom: 1rem;
+  }
+
+  .work-card-content {
+    margin-left: 0;
+  }
+
+  .work-card-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .work-card-content p {
+    font-size: 0.95rem;
+  }
+}

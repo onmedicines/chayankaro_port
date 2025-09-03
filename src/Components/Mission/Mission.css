@@ -1,0 +1,146 @@
+.mission-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem 4rem 10rem;
+  margin: 5rem auto 0;
+  max-width: 1100px;
+  /* gap: 0.5rem; */
+}
+
+.mission-image-container {
+  flex: 1 1 320px;
+  text-align: center;
+}
+
+.mission-image-container img {
+  width: 90%;
+  max-width: 320px;
+  height: auto;
+}
+
+.mission-text-container {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+.primary-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.primary-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+.mission-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.mission-feature-list li {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #333;
+}
+
+.mission-feature-list li svg {
+  color: #ff7a00;
+  margin-right: 0.6rem;
+  font-size: 1.2rem;
+}
+
+.mission-button {
+  background-color: #e37c2d !important;
+  font-weight: 600 !important;
+  border-radius: 40px !important;
+  padding: 0.75rem 2rem !important;
+  font-size: 1rem !important;
+  text-transform: none !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  align-self: flex-start;
+}
+
+.mission-button:hover {
+  background-color: #f0a535 !important;
+}
+
+/* ----------------------------------- */
+/* Tablet (768px – 1023px)             */
+/* ----------------------------------- */
+@media screen and (max-width: 1023px) {
+  .mission-container {
+    flex-direction: column;
+    padding: 3rem 2rem;
+  }
+
+  .mission-image-container {
+    text-align: center;
+  }
+
+  .mission-text-container {
+    align-items: center;
+    text-align: center;
+  }
+
+  .mission-feature-list li {
+    justify-content: center;
+  }
+
+  .mission-button {
+    align-self: center;
+  }
+}
+
+/* ----------------------------------- */
+/* Mobile (<768px)                     */
+/* ----------------------------------- */
+@media screen and (max-width: 767px) {
+  .mission-container {
+    padding: 2rem 1rem 5rem 2rem;
+    margin-top: 4rem;
+  }
+
+  .primary-heading {
+    font-size: 1.9rem;
+    text-align: center;
+  }
+
+  .primary-text {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .mission-feature-list li {
+    font-size: 0.95rem;
+    justify-content: flex-start;
+  }
+
+  .mission-text-container {
+    padding: 0 0.5rem;
+    align-items: center;
+    text-align: left;
+  }
+
+  .mission-button {
+    width: 100%;
+    text-align: center;
+    align-self: center;
+    padding: 1rem 0 !important;
+    font-size: 1rem !important;
+  }
+}

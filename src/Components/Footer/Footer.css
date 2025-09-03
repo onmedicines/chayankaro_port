@@ -1,0 +1,162 @@
+/* ===== Footer Wrapper ===== */
+.footer-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 3rem 5rem;
+    background: #fff;
+    margin-top: 6rem;
+    gap: 2rem;
+}
+
+/* ===== Left Side: Logo and Social Icons ===== */
+.footer-section-one {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo-container {
+    max-width: 200px;
+}
+
+.footer-icons {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-icons svg {
+    font-size: 1.5rem;
+    color: #4c4c4c;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.footer-icons svg:hover {
+    transform: scale(1.2);
+}
+
+/* ===== Right Side: Navigation and Contact Info ===== */
+.footer-section-two {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.footer-right-group {
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+}
+
+.footer-section-columns {
+    display: flex;
+    flex-direction: column;
+    min-width: 190px;
+    gap: 0.5rem;
+    align-items: flex-start;
+}
+
+.footer-section-columns span {
+    font-weight: 400;
+    color: #4c4c4c;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.footer-section-columns span:hover {
+    color: #e37c2d;
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.contact-icon {
+    color: #e37d2c;
+    font-size: 20px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.footer-link {
+    color: #4c4c4c;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.footer-link:hover {
+    color: #e37c2d;
+}
+
+/* ===== Bottom Bar ===== */
+.footer-bottom-bar {
+    background-color: #e37c2d;
+    text-align: center;
+    color: #ffffff;
+    font-size: 14px;
+    padding: 1rem 0rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ===== Responsive Styles ===== */
+@media (max-width: 1024px) {
+    .footer-wrapper {
+        flex-direction: column;
+        align-items: center;
+        padding: 3rem 2rem;
+    }
+
+    .footer-section-two {
+        justify-content: center;
+    }
+
+    .footer-right-group {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .footer-section-columns {
+        align-items: center;
+    }
+
+    .footer-contact-item {
+        justify-content: center;
+    }
+
+    .footer-link {
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-icons {
+        justify-content: center;
+    }
+
+    .footer-contact-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-link {
+        font-size: 15px;
+    }
+}
+
+.links {
+    margin-top: 1rem;
+}
